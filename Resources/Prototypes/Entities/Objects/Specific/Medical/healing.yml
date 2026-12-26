@@ -51,6 +51,8 @@
     count: 10
   - type: StackPrice
     price: 5
+  categories: # Frontier
+  - MedicalNF # Frontier
 
 - type: entity
   id: Ointment1
