@@ -56,6 +56,8 @@
   materials:
     Steel: 25
     Plastic: 25
+  categories: # Frontier
+  - MedicalNF # Frontier
 
 - type: latheRecipe
   id: Ointment
@@ -64,6 +66,8 @@
   materials:
     Glass: 25
     Plastic: 25
+  categories: # Frontier
+  - MedicalNF # Frontier
 
 - type: latheRecipe
   id: Gauze
@@ -71,6 +75,8 @@
   completetime: 1
   materials:
     Cloth: 100 # lathe more efficient than handcrafting
+  categories: # Frontier
+  - MedicalNF # Frontier
 
 - type: latheRecipe
   id: HandheldHealthAnalyzer
